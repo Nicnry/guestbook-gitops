@@ -492,3 +492,4 @@ def readiness_check():
 3. **Readiness Probe**: Kubernetes stops sending traffic if /ready fails
 
 See `src/health_endpoints.py` for a complete implementation example.
+
