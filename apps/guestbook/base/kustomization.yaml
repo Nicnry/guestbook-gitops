@@ -15,4 +15,4 @@ resources:
 images:
   - name: guestbook
     newName: ghcr.io/Nicnry/guestbook-gitops
-    newTag: main-63115db
+    newTag: main-d4627bb
